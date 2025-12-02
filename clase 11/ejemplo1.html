@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo Media Queries</title>
+
+    <style>
+        /* Estilo por defecto (pantallas grandes) */
+        h1 {
+            color: blue;
+            font-size: 40px;
+            text-align: center;
+        }
+
+        /* Media Query para pantallas pequeñas */
+        @media (max-width: 600px) {
+            h1 {
+                color: red;
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Hola, soy un texto que cambia según el tamaño de la pantalla</h1>
+</body>
+</html>

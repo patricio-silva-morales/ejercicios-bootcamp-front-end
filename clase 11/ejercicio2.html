@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            h1 {
+                color: red; /* A:0 B:0 C:1  Valor: 1 */
+            }
+            h1 h2 {
+                color: green; /* A:0 B:0 C:2 Valor: 2 */
+            }
+            h1 #color1 {
+                color: blue; /* A:1 B:0 C:1 Valor: 101 */
+            }
+            h1 .color2 {
+                color: orange !important; /* A:0 B:1 C:1 Valor: 11 */
+            }
+            h1 #color3 {
+                color: brown; /* A:1 B:0 C:1 Valor: 101 */                
+            }
+            h1 h2 .color4 {
+                color: chocolate; /* A:0 B:1 C:2 Valor: 12 */
+            }
+        </style>
+    </head>
+    <body>
+        <h1 style="margin: 10px; padding: 5px;">Título</h1>
+        <h2>Subtítulo</h2>
+    </body>
+</html>

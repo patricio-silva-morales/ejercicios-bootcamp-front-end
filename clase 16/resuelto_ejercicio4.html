@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sitio Bootstrap Ejercicio</title>
+    
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-info-subtle">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+        <div class="container">
+            <a class="navbar-brand text-danger" href="#">Mi Sitio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarEjemplo">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarEjemplo">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Enlace 1</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Enlace 2</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-4">
+
+        <section class="py-5 mb-4 bg-light rounded-3">
+            <div class="container">
+                <h1 class="display-5 fw-bold text-danger">Sección Destacada (Hero)</h1>
+                <p class="col-md-8 fs-5">
+                    Este es un texto llamativo para presentar el objetivo principal del sitio y guiar al usuario.
+                </p>
+            </div>
+        </section>
+
+        <main>
+            <h2 class="h3 text-danger mb-3">Contenido Principal</h2>
+            <p class="mb-4">
+                Aquí puedes incluir el contenido de tu documento HTML original, ahora organizado con Bootstrap y preparado para verse bien en distintos dispositivos.
+            </p>
+
+            <div class="text-center">
+                <img src="assets/img/imagen.png" alt="Imagen principal de ejemplo" class="img-fluid d-block mx-auto" width="400" height="300">
+
+                <a href="#" class="btn btn-primary mt-3">Llamada a la acción</a>
+
+                <div class="alert alert-success mt-4" role="alert">
+                    El sitio se ha cargado correctamente y está listo para ser utilizado.
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

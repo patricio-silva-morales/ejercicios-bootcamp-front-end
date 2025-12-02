@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="ASSETS/JS/jquery-3.7.1.min.js"></script>
+
+        <title>Ejercicio 2</title>
+    </head>
+    <body>
+        <div>
+            <label>Alumno</label><input id="alumno" type="text">
+        </div>
+        <div>
+            <label>Notas</label><button id="promediar">Promediar</button><button id="agregar">Agregar nota</button>
+            <div id="resultado"></div>
+            <div id="notas"></div>
+        </div>
+
+        <script>
+            $(document).ready(function(){
+                $("#agregar").click(function(){
+                    $("#notas").append("<div><input name='nota' type='number' step='0.1' min='1' max='7'><a href='#' class='eliminar'>X</a></div>");
+                });
+                $(document).on("click", ".eliminar", function(e){
+                    e.preventDefault();
+                    $(this).parent().remove();
+                });
+                $("#promediar").click(function(){
+                    let suma = 0;
+                    let cantidad = 0;
+                    $("#notas input").each(function(){
+                        let valor = Number($(this).val());
+
+                        suma = suma + valor;
+                        
+                        if ($(this).val() != "") {
+                            cantidad++; // Es lo mismo que: cantidad = cantidad + 1;
+                        }
+                    });
+                    $("#resultado").text("El resultado de la suma es: " + (suma/cantidad));
+                });
+            });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Ejercicio 1</title>
+
+        <script>
+            function numero_mayor(numero1, numero2){
+                if (numero1 > numero2){
+                    return numero1;
+                }
+                else{
+                    return numero2;
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <input type="number" id="num1" placeholder="Ingrese el primer número">
+        <input type="number" id="num2" placeholder="Ingrese el segundo número">
+        <button onclick="alert(
+                            numero_mayor(
+                                Number(document.getElementById('num1').value), 
+                                Number(document.getElementById('num2').value)
+                            )
+                        );">Mayor</button>
+    </body>
+</html>

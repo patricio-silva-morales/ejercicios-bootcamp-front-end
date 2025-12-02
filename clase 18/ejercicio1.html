@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="ASSETS/JS/jquery-3.7.1.min.js"></script>
+
+        <title>Ejercicio 1</title>
+    </head>
+    <body>
+        <input type="number" id="monto">
+        <button id="calculo">Calcular</button>
+        <div id="resultado"></div>
+
+        <script>
+            $(document).ready(function(){
+                $("#calculo").click(function(){
+                    let valor = Number($("#monto").val());
+
+                    console.log(valor);
+                    console.log(valor * 19/100);
+
+                    $("#resultado").text("IVA: " + (valor * 19/100));
+                });
+            });
+        </script>
+    </body>
+</html>

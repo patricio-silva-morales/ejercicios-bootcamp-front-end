@@ -1,0 +1,42 @@
+<!DOCTYPE html> <html> <head> 
+    <script src="assets/js/jquery-3.7.1.min.js"></script> 
+    <title>Notas alumno</title> <style> h1 { text-align: center; } #caja1 { Margin: 30px 25px 30px 25px; padding: 30px; border-radius: 15px; background-color: lightblue;
+        }
+        .caja2 {
+            Margin: 30px 25px 30px 25px;
+            padding: 30px;
+            border-radius: 15px;
+            background-color: lightblue;
+        }
+    </style>
+</head>
+<body>
+    <h1> Notas </h1>
+    <div id="caja1">
+        <label>Nombre Alumno</label><input id="nombre alumno" type="text" placeholder="Nombre">
+    </div>
+    <div class="caja2">
+        <button id="agregar">Agregar notas</button>
+        <button id="total">Promedio</button>
+        <div id="notas"></div>
+    </div>
+
+    <script>
+        $(document).ready(function(){
+            $("#agregar").click(function(){
+                $("#notas").append("<div><input type='number' name='caja'><a href='#' class='eliminar'>x</a></div>")
+
+            });    
+        
+        $(document).on("click", ".eliminar", function(e){
+            e.preventDefault();
+            $(this).parent().remove();
+
+        })
+        });
+
+
+    </script>
+
+</body>
+</html>

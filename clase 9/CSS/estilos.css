@@ -1,0 +1,28 @@
+body {
+        background-color: cadetblue; 
+}
+
+h1, h2 {
+        font-family: Verdana, Georgia; 
+}
+
+h1 {
+        font-size: 32px; 
+        font-style: italic; 
+        color: red;                
+}
+
+h2 {
+        font-size: 24px; color: blue; 
+}
+
+p {
+        font-size: 16px; 
+        font-family: Arial, Georgia; 
+        font-weight: 100; 
+        color: green;
+}
+
+b {     
+        background-color: DodgerBlue; 
+}

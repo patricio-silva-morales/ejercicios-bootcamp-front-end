@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="ASSETS/JS/jquery-3.7.1.min.js"></script>
+
+        <title>Ejercicio 4</title>
+    </head>
+    <body>
+        <input id="numero1" type="number">
+        <input id="numero2" type="number">
+        
+        <button id="suma">Sumar</button>
+        <button id="resta">Restar</button>
+        <button id="multiplicacion">Multiplicar</button>
+        <button id="division">Dividir</button>
+
+        <div id="resultado"></div>
+
+        <script>
+            $(document).ready(function(){
+                $("#suma").click(function(){
+                    let num1 = $("#numero1").val();
+                    let num2 = $("#numero2").val();
+
+                    $("#resultado").text(Number(num1) + Number(num2));
+                });
+                $("#resta").click(function(){
+                    let num1 = $("#numero1").val();
+                    let num2 = $("#numero2").val();
+
+                    $("#resultado").text(Number(num1) - Number(num2));
+                });
+                $("#multiplicacion").click(function(){
+                    let num1 = $("#numero1").val();
+                    let num2 = $("#numero2").val();
+
+                    $("#resultado").text(Number(num1) * Number(num2));
+                });
+                $("#division").click(function(){
+                    let num1 = $("#numero1").val();
+                    let num2 = $("#numero2").val();
+
+                    $("#resultado").text(Number(num1) / Number(num2));
+                });
+            });
+        </script>
+
+    </body>
+</html>

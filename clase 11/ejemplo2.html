@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<head>
+    <title>Ejemplo Media Queries</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4ff;
+            margin: 40px;
+        }
+
+        .caja {
+            background-color: white;
+            padding: 30px;
+            margin: 20px auto; /* Efecto de centrado */
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #003366;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #333;
+            font-size: 18px;
+        }
+
+        /* Pantallas medianas (tablets) */
+        @media (max-width: 900px) {
+            body {
+                background-color: #e8ffee;
+                margin: 20px;
+            }
+
+            .caja {
+                padding: 20px;
+            }
+
+            h1 {
+                color: #006633;
+            }
+
+            p {
+                font-size: 16px;
+                color: #222;
+            }
+        }
+
+        /* Pantallas pequeñas (móviles) */
+        @media (max-width: 600px) {
+            body {
+                background-color: #fff3e6;
+                margin: 10px;
+            }
+
+            .caja {
+                padding: 15px;
+            }
+
+            h1 {
+                color: #cc5500;
+                font-size: 22px;
+            }
+
+            p {
+                font-size: 14px;
+                color: #444;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="caja">
+        <h1>Texto adaptable</h1>
+        <p>Este texto cambia de acuerdo a las dimensiones de la pantalla. Prueba achicar o agrandar la ventana.</p>
+    </div>
+</body>
+</html>

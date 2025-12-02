@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="ASSETS/JS/jquery-3.7.1.min.js"></script>
+        
+        <title>Ejercicio 3</title>
+    </head>
+    <body>
+        <input type="text" id="nombre" placeholder="Ingrese nombre">
+        <input type="text" id="apellido" placeholder="Ingrese apellido">
+        <button id="mostrar">Clic</button>
+        <button id="limpiar">Limpiar</button>
+        
+        <div id="resultado"></div>
+
+        <script>
+            $(document).ready(function() {
+               $("#mostrar").click(function(){
+                    let nombre = $("#nombre").val();
+                    let apellido = $("#apellido").val();
+
+                    $("#resultado").text(nombre + " " + apellido);
+                }) 
+            });
+        </script>
+    </body>
+</html>

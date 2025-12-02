@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="ASSETS/JS/jquery-3.7.1.min.js"></script>
+
+        <title>Ejercicio 1</title>
+    </head>
+    <body>
+        <div>
+            <label>Nombre</label><input id="nombreCliente" type="text">
+        </div>
+        <div>
+            <label>Direcciones</label><button id="agregar">Agregar dirección</button>
+            <div id="direcciones"></div>
+        </div>
+
+        <script>
+            $(document).ready(function(){
+                $("#agregar").click(function(){
+                    $("#direcciones").append("<div><input type='text' name='direccion'><a href='#' class='eliminar'>X</a></div>");
+                });
+                $(document).on("click", ".eliminar", function(e){
+                    e.preventDefault();
+                    $(this).parent().remove();
+                });
+            });
+        </script>
+    </body>
+</html>

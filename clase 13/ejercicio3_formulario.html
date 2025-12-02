@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Formulario</title>
+        <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+    <body class="bg-light">
+        <div class="container p-5 mt-5 bg-white rounded-3 shadow">
+            <div class="row mb-4">
+                <div class="col">
+                    <h1 class="h3 text-center">Ejemplo de Formulario</h1>
+                </div>
+            </div>
+
+            <form action="ejercicio1.html" method="get">
+                <div class="row mb-3">
+                    <div class="col">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" name="txtNombre" id="nombre" placeholder="Ingrese nombre">
+                    </div>    
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col">
+                        <label for="edad" class="form-label">Edad</label>
+                        <input type="number" class="form-control" name="txtEdad" id="edad" placeholder="Ingrese edad">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col">
+                        <label for="password" class="form-label">Contraseña</label>
+                        <input type="password" class="form-control" name="txtPassword" id="password" placeholder="Ingrese contraseña">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col form-check">
+                        <input class="form-check-input" type="checkbox" name="chkDescuento" id="descuento">
+                        <label class="form-check-label ms-1" for="descuento">Aplicar descuento</label>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-12">
+                        <span class="d-block mb-1 fw-semibold">Isapre</span>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="isapre" value="1" id="Colmena">
+                            <label class="form-check-label" for="Colmena">Colmena</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="isapre" value="2" id="CruzBlanca">
+                            <label class="form-check-label" for="CruzBlanca">Cruz Blanca</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mb-4">
+                    <div class="col">
+                        <label for="estadoCivil" class="form-label">Estado civil</label>
+                        <select class="form-select" name="txtEstadoCivil" id="estadoCivil">
+                            <option value="1">Soltero(a)</option>
+                            <option value="2">Casado(a)</option>
+                            <option value="0">Otro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col">
+                        <input type="submit" class="btn btn-primary w-100" name="btnEnviar" id="enviar" value="Enviar">
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
